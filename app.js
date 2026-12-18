@@ -30,7 +30,7 @@ $$('.sp').forEach(h=>{if(calm)return;h.setAttribute('aria-label',h.textContent);
 
 /* 3D tours */
 const order=['ridge','sandhurst','penthouse'],lazy=src=>new Promise((y,n)=>{const s=document.createElement('script');s.src=src;s.onload=y;s.onerror=n;document.body.append(s)});
-let ready;const walk=async(id,b)=>{const t=b&&b.textContent;if(b)b.textContent='Opening…';try{ready=ready||(async()=>{await lazy('vendor/three.min.js');await lazy('houses.js');await lazy('walk.js')})();await ready;if($('#sheet').open){$('#sheet').dataset.back=location.hash;$('#sheet').close()}Walk.open(id)}catch(e){console.error(e);ready=null;if(b)b.textContent='Could not load, try again';return}if(b)b.textContent=t};
+let ready;const walk=async(id,b)=>{const t=b&&b.textContent;if(b)b.textContent='Opening…';try{ready=ready||(async()=>{await lazy('vendor/three.min.js');await lazy('houses.js');await lazy('light.js');await lazy('walk.js')})();await ready;if($('#sheet').open){$('#sheet').dataset.back=location.hash;$('#sheet').close()}Walk.open(id)}catch(e){console.error(e);ready=null;if(b)b.textContent='Could not load, try again';return}if(b)b.textContent=t};
 $('.tours').innerHTML=order.map(id=>{const h=HOMES.find(x=>x.tour===id);return `<button class="tour" data-t="${id}"><img loading="lazy" src="img/tour-${id}.jpg" alt="3D view of ${h.name}"><div><span><h3>${h.name}</h3>${h.suburb}, ${h.city}. ${M(h.price)}</span><span class="btn">Walk inside</span></div></button>`}).join('');
 $('.tours').onclick=e=>{const t=e.target.closest('.tour');if(t)walk(t.dataset.t,$('.btn',t))};
 

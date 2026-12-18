@@ -4,7 +4,7 @@
 const PLANS = {
 ridge: {
   title:'Ridge House', place:'Waterkloof Ridge, Pretoria', H:3.5, mode:'dusk',
-  look:{wall:'#e9e3da',floor:'oak',soft:'#8f8a80',accent:'#cf0a1a',wood:'#6b4630',stone:true,front:'batten',sides:'stone',fascia:'#221c1a',tile:'slate'},
+  look:{wall:'#e9e3da',floor:'oak',soft:'#8f8a80',accent:'#4d6459',wood:'#6b4630',stone:true,front:'batten',sides:'stone',fascia:'#221c1a',tile:'slate'},
   box:[0,0,24,12], roof:[-1.4,-3.4,25.4,13.4],
   rooms:[['Living room',0,0,9,7],['Kitchen and dining',9,0,9,7],['Library',0,7,7,5],['Entrance hall',7,7,6,5],['Passage',13,7,5,1.6],['Guest bedroom',13,8.6,5,3.4],['Main suite',18,0,6,8.6],['Main bathroom',18,8.6,6,3.4,'tile']],
   walls:[
@@ -13,7 +13,7 @@ ridge: {
   items:[
     ['clad',.12,3.5,-90,{w:6.8}],['fire',.22,3.5,-90,{w:2.6}],['rug',4.4,3.5,0,{w:5,d:3.6,c:'#b9ada0'}],['sofa',6.6,3.5,90,{w:3.2}],['sofa',4.1,5.7,0,{w:2.6}],['arm',3.3,1.5,200,{}],['arm',5,1.45,165,{}],['ctable',4.3,3.5,0,{r:.62}],['ctable',3.5,4.2,0,{r:.4,h:.5}],['plant',8.3,6.3,0,{h:2.1}],['lamp',8.3,.8,0,{}],['art',3,6.89,0,{w:2.6,h:1.5,s:3}],['curtain',.55,.3,0,{w:.8}],['curtain',8.5,.3,0,{w:.7}],
     ['dtable',11.2,3.4,0,{w:1.2,d:3.2,n:4}],['pend',11.2,3.4,0,{n:3,dz:1}],['kwall',17.86,3.5,90,{w:6.2}],['island',15.2,3.6,90,{w:3.4}],['pend',15.2,3.6,0,{n:3,dz:1.1,s:1}],['art',10,6.89,0,{w:0,h:0,s:1}],['plant',9.6,6.4,0,{h:1.6}],
-    ['shelf',3.2,7.12,180,{w:5.6,h:2.9}],['desk',3.3,10.2,0,{}],['chair',3.3,11.05,0,{}],['rug',3.4,9.8,0,{w:4,d:2.8,c:'#b3121c'}],['arm',1.2,11,-40,{}],['lamp',.6,7.9,0,{}],
+    ['shelf',3.2,7.12,180,{w:5.6,h:2.9}],['desk',3.3,10.2,0,{}],['chair',3.3,11.05,0,{}],['rug',3.4,9.8,0,{w:4,d:2.8,c:'#5c6a62'}],['arm',1.2,11,-40,{}],['lamp',.6,7.9,0,{}],
     ['console',12.82,10.6,90,{w:2}],['art',12.88,10.6,90,{w:1.5,h:1.5,s:7}],['rug',9.9,9.6,0,{w:2.4,d:3.6,c:'#8e7a6b'}],['plant',7.6,11.3,0,{h:1.9}],['pend',10,9.6,0,{n:5,ring:1}],
     ['bed',16.2,11.72,0,{w:1.6}],['rug',16.2,10.4,0,{w:2.4,d:1.4,c:'#a39a90'}],['art',13.12,10.5,-90,{w:1.3,h:1,s:5}],
     ['bed',21.3,8.3,0,{w:2}],['clad2',21.6,8.49,0,{w:4.6}],['rug',21.2,6.2,0,{w:4,d:3,c:'#b7aca2'}],['bench',21.3,5.6,0,{}],['arm',19.2,1.6,215,{}],['ctable',20.4,1.2,0,{r:.32,h:.52}],['wardrobe',18.12,4.2,-90,{w:3.6}],['curtain',18.55,.3,0,{w:.6}],['curtain',23.5,.3,0,{w:.6}],
@@ -30,7 +30,7 @@ ridge: {
     ['dining','Kitchen and dining',10,6.2,-35,'Seats eight at the table and four at the marble island.',['hall','living','deckE']],
     ['living','Living room',7.9,2,125,'A dry-stone chimney wall anchors the room, and the north wall slides open to the terrace.',['dining','deckW']],
     ['deckW','Pool terrace',3.2,-4,-35,'Thirteen metres of heated water, with the main rooms opening straight onto it.',['living','deckE']],
-    ['deckE','Outdoor lounge',15.5,-3.9,-60,'A covered outdoor lounge with views north over the city.',['deckW','suite','dining']],
+    ['deckE','Outdoor lounge',15.5,-3.9,-82,'A covered outdoor lounge with views north over the city.',['deckW','suite','dining']],
     ['turn','Passage',13.9,7.75,-90,'The bedroom wing sits behind its own door.',['hall','guest','door2']],
     ['guest','Guest bedroom',17.2,9.2,138,'A quiet double room on the garden side.',['turn']],
     ['door2','Suite door',18.7,7.75,-60,'',['turn','suite','bathroom']],
@@ -40,7 +40,7 @@ ridge: {
 },
 sandhurst: {
   title:'The Sandhurst Pavilion', place:'Sandhurst, Johannesburg', H:3.8, mode:'day',
-  look:{sides:'stone',wall:'#f6f5f3',floor:'marble',soft:'#e7e3de',accent:'#f5b90a',wood:'#a9774b',fascia:'#2a2726',tile:'marble',soffit:'wood'},
+  look:{sides:'stone',wall:'#f6f5f3',floor:'marble',soft:'#e7e3de',accent:'#b99a63',wood:'#9a7a58',fascia:'#2a2726',tile:'marble',soffit:'wood'},
   box:[0,0,22,17], roof:[-1.2,-6,23.2,18.2],
   rooms:[['Living room',0,0,10,8],['Dining room',10,0,6,8],['Kitchen',16,0,6,8],['Gallery hall',0,8,22,3],['Main suite',0,11,7,6,'oak'],['Main bathroom',7,11,4,6,'tile'],['Wine room',11,11,4,6,'oak'],['Music room',15,11,7,6,'oak']],
   walls:[
@@ -48,14 +48,14 @@ sandhurst: {
     [10,0,10,8,[[.8,6.2,'door']]],[16,0,16,8,[[1.4,4.6,'door']]],[0,8,22,8,[[3.4,3.2,'door'],[11.4,3.2,'door'],[19.4,1.6,'door']]],
     [0,11,22,11,[[3,1.3,'door'],[12.2,1.6,'door'],[17.4,2.2,'door']]],[7,11,7,17,[[1.2,1.2,'door']]],[11,11,11,17,[]],[15,11,15,17,[]]],
   items:[
-    ['rug',4.8,4.1,0,{w:5.6,d:4.4,c:'#f3e3ae'}],['sofa',4.8,6.6,0,{w:3.6}],['sofa',1.9,4.1,-90,{w:2.8}],['arm',7.7,3.3,75,{a:1}],['arm',7.7,4.9,100,{a:1}],['ctable',4.8,4.1,0,{r:.75}],['ctable',5.7,4.8,0,{r:.42,h:.48}],['plant',9.2,7.2,0,{h:2.3}],['lamp',.8,6.9,0,{}],['pend',4.8,4.1,0,{n:7,ring:1.3}],['curtain',.45,.35,0,{w:.6}],['curtain',9.6,.35,0,{w:.5}],['art',8.4,7.89,0,{w:1.5,h:1.9,s:2}],
+    ['rug',4.8,4.1,0,{w:5.6,d:4.4,c:'#ddd3c0'}],['sofa',4.8,6.6,0,{w:3.6}],['sofa',1.9,4.1,-90,{w:2.8}],['arm',7.7,3.3,75,{a:1}],['arm',7.7,4.9,100,{a:1}],['ctable',4.8,4.1,0,{r:.75}],['ctable',5.7,4.8,0,{r:.42,h:.48}],['plant',9.2,7.2,0,{h:2.3}],['lamp',.8,6.9,0,{}],['pend',4.8,4.1,0,{n:7,ring:1.3}],['curtain',.45,.35,0,{w:.6}],['curtain',9.6,.35,0,{w:.5}],['art',8.4,7.89,0,{w:1.5,h:1.9,s:2}],
     ['dtable',13,4.1,0,{w:1.3,d:3.8,n:5}],['pend',13,4.1,0,{n:5,dz:.75,s:1}],
     ['kwall',21.86,4,90,{w:7}],['island',18.8,3.9,90,{w:4.2}],['pend',18.8,3.9,0,{n:3,dz:1.3}],
     ['art',1.5,8.12,180,{w:1.6,h:1.6,s:11}],['art',9,8.12,180,{w:2.4,h:1.6,s:4}],['art',17.2,8.12,180,{w:2.4,h:1.6,s:8}],['art',8,10.88,0,{w:3,h:1.7,s:6}],['art',15.9,10.88,0,{w:1.6,h:1.6,s:9}],['plinth',10.2,10.4,0,{}],['plinth',1,10.3,0,{}],
-    ['bed',3.4,16.7,0,{w:2}],['clad2',3.4,16.89,0,{w:6.6}],['rug',3.4,14.4,0,{w:4.4,d:3,c:'#f0dc9c'}],['bench',3.4,13.9,0,{}],['arm',1.1,12.2,-140,{a:1}],['wardrobe',6.88,15,90,{w:3.4}],
+    ['bed',3.4,16.7,0,{w:2}],['clad2',3.4,16.89,0,{w:6.6}],['rug',3.4,14.4,0,{w:4.4,d:3,c:'#d9cfbd'}],['bench',3.4,13.9,0,{}],['arm',1.1,12.2,-140,{a:1}],['wardrobe',6.88,15,90,{w:3.4}],
     ['bath',9,16,0,{}],['vanity',10.88,13.4,90,{w:2.4}],['shower',7.75,15,0,{}],['plant',10.4,16.4,0,{h:1.6}],
-    ['wine',11.12,14.1,-90,{w:5.2}],['wine',14.88,14.1,90,{w:5.2}],['ctable',13,14.6,0,{r:.5,h:1.02}],['stool',12.1,14.8,0,{}],['stool',13.9,14.4,0,{}],['pend',13,14.6,0,{n:3,dz:.5,s:1}],
-    ['piano',18.4,14.4,150,{}],['shelf',15.12,14,-90,{w:5,h:3}],['arm',21,12.2,135,{a:1}],['lamp',21.3,16.2,0,{}],['rug',18.4,14.2,0,{w:4.6,d:4,c:'#4b3f73'}]],
+    ['wine',11.12,14.1,-90,{w:5.2}],['wine',14.88,14.1,90,{w:5.2}],['ctable',13,14.6,0,{r:.5,h:1.02}],['stool',12.1,14.8,0,{}],['stool',13.9,14.4,0,{}],['pend',13,14.6,0,{n:3,dz:.5,s:1,k:.7}],
+    ['piano',18.4,14.4,150,{}],['shelf',15.12,14,-90,{w:5,h:3}],['arm',21,12.2,135,{a:1}],['lamp',21.3,16.2,0,{}],['rug',18.4,14.2,0,{w:4.6,d:4,c:'#4d5a55'}]],
   pool:[1,-15,16,5], deck:[-1.2,-18,24.4,18], garden:[-14,-30,50,50],
   out:[['dtable',18.6,-3,0,{w:1.1,d:2.6,n:3}],['sofa',4,-2.2,180,{w:3,o:1}],['sofa',4,-4.9,0,{w:3,o:1}],['ctable',4,-3.55,0,{r:.5}],['lounger',4,-8.6,180],['lounger',6,-8.6,180],['lounger',10,-8.6,180],['lounger',12,-8.6,180],['parasol',5,-7.6,0],['parasol',11,-7.6,0],['planter',20.5,-12,90,{w:6}]],
   posts:[[-.6,-5.5,1],[8,-5.5,1],[15,-5.5,1],[22.6,-5.5,1]],
@@ -79,18 +79,18 @@ sandhurst: {
 },
 penthouse: {
   title:'Skyline Penthouse', place:'Sandton Central, Johannesburg', H:3.4, mode:'night',
-  look:{wall:'#d9d6d2',floor:'oakdark',soft:'#5c5a60',accent:'#ffcb05',wood:'#4a3428',fascia:'#3a3838',tile:'slate',concrete:true},
+  look:{wall:'#d9d6d2',floor:'oakdark',soft:'#5c5a60',accent:'#a98d5c',wood:'#4a3428',fascia:'#3a3838',tile:'slate',concrete:true},
   box:[0,0,18,13], roof:[-.4,-.6,18.4,13.4],
   rooms:[['Living room',0,0,10,7],['Kitchen and dining',10,0,8,7],['Main suite',0,7,7,6],['Main bathroom',7,7,3.5,6,'tile'],['Lift lobby',10.5,7,3.5,6],['Second bedroom',14,7,4,6]],
   walls:[
     [0,0,18,0,[[.4,9.2,'slide'],[10.6,6.9,'slide']]],[0,0,0,13,[[.5,6,'glass'],[7.5,5,'glass']]],[0,13,18,13,[[8,1.6,'win'],[14.6,2.8,'win']]],[18,0,18,13,[[.5,3,'glass'],[8,4,'glass']]],
     [10,0,10,7,[[1,4.8,'door']]],[0,7,18,7,[[5,1.2,'door'],[11.1,2.3,'door']]],[7,7,7,13,[[1,1.1,'door']]],[10.5,7,10.5,13,[]],[14,7,14,13,[[1,1.1,'door']]]],
   items:[
-    ['rug',4.6,3.4,0,{w:5.2,d:3.8,c:'#3c3546'}],['sofa',4.6,5.6,0,{w:3.4}],['sofa',1.5,3.4,-90,{w:2.6}],['arm',7.5,3,80,{a:1}],['ctable',4.6,3.4,0,{r:.7}],['ctable',5.4,2.8,0,{r:.4,h:.5}],['lamp',.7,6.2,0,{}],['tv',8.1,6.89,0,{w:2}],['art',3.2,6.89,0,{w:2.2,h:1.3,s:12}],['plant',9.3,6.4,0,{h:1.9}],['pend',4.6,3.4,0,{n:9,ring:1.1}],
+    ['rug',4.6,3.4,0,{w:5.2,d:3.8,c:'#5d5850'}],['sofa',4.6,5.6,0,{w:3.4}],['sofa',1.5,3.4,-90,{w:2.6}],['arm',7.5,3,80,{a:1}],['ctable',4.6,3.4,0,{r:.7}],['ctable',5.4,2.8,0,{r:.4,h:.5}],['lamp',.7,6.2,0,{}],['tv',8.1,6.89,0,{w:2}],['art',3.2,6.89,0,{w:2.2,h:1.3,s:12}],['plant',9.3,6.4,0,{h:1.9}],['pend',4.6,3.4,0,{n:9,ring:1.1}],
     ['dtable',11.9,3.3,0,{w:1.1,d:2.8,n:4}],['pend',11.9,3.3,0,{n:3,dz:.9,s:1}],['kwall',17.86,5,90,{w:3.6}],['island',15.2,4,90,{w:3}],['pend',15.2,4,0,{n:3,dz:.9}],['plant',17.3,.8,0,{h:1.5}],
-    ['bed',3.2,12.7,0,{w:2}],['clad2',3.2,12.89,0,{w:6.2}],['rug',3.2,10.6,0,{w:4,d:2.8,c:'#8c1a1c'}],['bench',3.2,9.9,0,{}],['wardrobe',6.88,10.9,90,{w:3.4}],['arm',1,8.2,-150,{a:1}],
+    ['bed',3.2,12.7,0,{w:2}],['clad2',3.2,12.89,0,{w:6.2}],['rug',3.2,10.6,0,{w:4,d:2.8,c:'#6f675c'}],['bench',3.2,9.9,0,{}],['wardrobe',6.88,10.9,90,{w:3.4}],['arm',1,8.2,-150,{a:1}],
     ['bath',8.75,12,0,{}],['vanity',10.38,9.4,90,{w:2}],['shower',7.75,10.8,0,{}],
-    ['lift',12.2,12.88,0,{}],['console',10.62,9.6,-90,{w:1.8}],['art',10.62,9.6,-90,{w:1.3,h:1.3,s:14}],['rug',12.2,9.8,0,{w:2,d:3.2,c:'#a3201f'}],
+    ['lift',12.2,12.88,0,{}],['console',10.62,9.6,-90,{w:1.8}],['art',10.62,9.6,-90,{w:1.3,h:1.3,s:14}],['rug',12.2,9.8,0,{w:2,d:3.2,c:'#4a5f56'}],
     ['bed',16,12.7,0,{w:1.6}],['rug',16,11,0,{w:2.8,d:1.8,c:'#9a8f80'}],['desk',16.6,7.6,180,{}]],
   pool:[12.2,-6.6,5,2.6], deck:[-.4,-8,18.8,8], up:true,
   out:[['sofa',4,-2.3,0,{w:3,o:1}],['sofa',1.4,-4.4,-90,{w:2.4,o:1}],['arm',6.6,-4.2,95,{}],['ctable',4,-4.3,0,{r:.6}],['lounger',9.4,-5,180],['lounger',10.8,-5,180],['planter',4,-7.3,0,{w:6}],['planter',17.6,-2,90,{w:2.6}],['firebowl',8.6,-2.4,0]],
