@@ -1,6 +1,6 @@
 :root{color-scheme:light;--ox:#cf0a1a;--deep:#2a0306;--li:#ffcb05;--vi:#cf0a1a;--w:#fff;--d:"Forum",Georgia,serif;--ease:cubic-bezier(.2,.8,.2,1);--g:max(5vw,18px)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}html.lock{overflow:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:114px;-webkit-text-size-adjust:100%}html.lock{overflow:hidden}
 body{margin:0;background:var(--ox);color:var(--w);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%}h1,h2,h3,p,dl,dd,ol,pre{margin:0;padding:0}
 h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.06;text-wrap:balance}
@@ -27,7 +27,8 @@ section{padding:clamp(72px,10vw,150px) var(--g);position:relative}
 @keyframes draw{to{stroke-dashoffset:0}}@keyframes show{to{opacity:1}}@keyframes gone{to{opacity:0;transform:scale(1.5)}}
 
 /* header */
-#top{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:26px;padding:14px var(--g);transition:transform .5s var(--ease),background .4s}
+#demo{position:fixed;inset:0 0 auto;z-index:21;height:30px;background:var(--li);color:var(--deep);font-size:clamp(11.5px,3.4vw,14px);line-height:30px;text-align:center;white-space:nowrap}
+#top{position:fixed;inset:30px 0 auto;z-index:20;display:flex;align-items:center;gap:26px;padding:14px var(--g);transition:transform .5s var(--ease),background .4s}
 #top.solid{background:var(--ox)}#top.up{transform:translateY(-100%)}#top:focus-within{transform:none}
 .logo{margin-right:auto;display:flex;align-items:center;gap:14px;text-decoration:none}.logo svg{display:block}.logo .m{height:46px;width:46px;transition:transform .6s var(--ease)}.logo .t{height:22px;width:auto}.logo:hover .m{transform:scale(1.1)}
 .logo [fill="var(--b)"]{transition:transform .7s var(--ease);transform-origin:50% 100%}.logo:hover [fill="var(--b)"]{transform:scaleX(.55);transform-box:fill-box}
