@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lee Homes</title>
+<meta name="claude:search" content="A luxury real estate website for Lee Homes with thirty sample homes in Johannesburg and Pretoria. Visitors filter and shortlist homes, open listings, walk through three furnished houses in 3D, and work out bond repayments and transfer duty. Bright red and yellow with arch shapes, large photography and scroll animation. Also: property listings site, estate agency homepage, virtual house tour.">
+<meta name="description" content="Lee Homes sells exceptional houses, estates and penthouses in Johannesburg and Pretoria. Explore thirty homes and walk through three in 3D.">
+<link rel="icon" href="logo/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
+<div id="intro" aria-hidden="true"><div class="im"></div></div>
+<a class="skip" href="#homes">Skip to homes</a>
+
+<header id="top">
+  <a class="logo" href="#hero" aria-label="Lee Homes, back to top"></a>
+  <nav id="menu" aria-label="Main">
+    <a href="#homes">Homes</a><a href="#walkthroughs">3D walkthroughs</a><a href="#areas">Areas</a><a href="#costs">Buying</a><a href="#selling">Selling</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="saved" aria-label="Show your shortlist">Shortlist <b>0</b></button>
+  <button id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main>
+<section id="hero">
+  <div class="pic"><img src="img/hero.jpg" alt="A glass-fronted house lit from within at dusk, above a garden of grasses" data-p=".22" fetchpriority="high"></div>
+  <div class="in">
+    <h1>Exceptional homes in Johannesburg and Pretoria</h1>
+    <p>Thirty houses, estates and penthouses. Three of them you can walk through right now, in 3D.</p>
+    <form id="find">
+      <label>City<select id="f-city"><option value="">Both cities</option><option>Johannesburg</option><option>Pretoria</option></select></label>
+      <label>Bedrooms<select id="f-beds"><option value="0">Any</option><option value="3">3 or more</option><option value="4">4 or more</option><option value="5">5 or more</option><option value="6">6 or more</option></select></label>
+      <label>Price up to<select id="f-max"><option value="0">Any price</option><option value="10000000">R10 million</option><option value="15000000">R15 million</option><option value="25000000">R25 million</option><option value="40000000">R40 million</option></select></label>
+      <button class="btn">Find a home</button>
+    </form>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><p></p></div>
+
+<section id="cities" class="dark">
+  <div class="lead"><h2 class="sp">Two cities, forty minutes apart, and very different ways to live</h2></div>
+  <div class="duo">
+    <a href="#homes" data-city="Johannesburg"><div class="arch"><img loading="lazy" src="img/c-jhbjac.jpg" alt="The Johannesburg skyline behind flowering jacarandas" data-p=".12"></div><h3>Johannesburg</h3><p>Old Houghton acres, Sandhurst pavilions and penthouses above Sandton, under one of the largest urban tree canopies anywhere.</p><span class="go"></span></a>
+    <a href="#homes" data-city="Pretoria"><div class="arch"><img loading="lazy" src="img/c-jacaranda.jpg" alt="A jacaranda tree in full purple bloom in Pretoria" data-p=".12"></div><h3>Pretoria</h3><p>Embassy avenues in Waterkloof, golf estates in the east and streets that turn purple every October.</p><span class="go"></span></a>
+  </div>
+</section>
+
+<section id="walkthroughs" class="sun">
+  <div class="lead"><h2 class="sp">Walk through the front door before you book a viewing</h2><p>Three homes are modelled in 3D. Take the guided tour or wander on your own, change the time of day, and lift the roof off to see the plan.</p></div>
+  <div class="tours"></div>
+</section>
+
+<section id="homes" class="light">
+  <div class="lead"><h2 class="sp">The collection</h2><p id="count" aria-live="polite"></p></div>
+  <form id="filters" onsubmit="return false">
+    <div class="seg" role="group" aria-label="City"><button type="button" data-c="" aria-pressed="true">Both cities</button><button type="button" data-c="Johannesburg" aria-pressed="false">Johannesburg</button><button type="button" data-c="Pretoria" aria-pressed="false">Pretoria</button></div>
+    <label><span>Search</span><input id="q" type="search" placeholder="Suburb, name or feature" autocomplete="off"></label>
+    <label><span>Type</span><select id="type"><option value="">All types</option><option>House</option><option>Estate home</option><option>Penthouse</option><option>Townhouse</option><option>Apartment</option></select></label>
+    <label><span>Bedrooms</span><select id="beds"><option value="0">Any</option><option value="3">3+</option><option value="4">4+</option><option value="5">5+</option><option value="6">6+</option></select></label>
+    <label><span>Price up to</span><select id="max"><option value="0">Any price</option><option value="10000000">R10m</option><option value="15000000">R15m</option><option value="25000000">R25m</option><option value="40000000">R40m</option></select></label>
+    <label><span>Sort</span><select id="sort"><option value="f">Featured first</option><option value="d">Highest price</option><option value="a">Lowest price</option><option value="s">Largest home</option></select></label>
+    <button type="button" id="only3d" class="tog" aria-pressed="false">3D only</button><button type="button" id="onlysaved" class="tog" aria-pressed="false">Shortlist</button>
+  </form>
+  <div id="grid"></div>
+  <p class="more"><button class="btn" id="more"></button></p>
+  <p class="note">Sample listings. Homes, prices and descriptions are illustrative, and the photography is representative.</p>
+</section>
+
+<section id="areas" class="dark">
+  <div class="lead"><h2 class="sp">Where the homes are</h2><p>Each light is a home, placed by suburb. Choose one to open it.</p></div>
+  <div class="map"><div class="plot"></div><div class="list"></div></div>
+</section>
+
+<section id="costs" class="sun">
+  <div class="lead"><h2 class="sp">What a home really costs to buy</h2><p>Set a price and a deposit to see the monthly bond and the transfer duty due to SARS.</p></div>
+  <div class="calc">
+    <form onsubmit="return false">
+      <label for="c-price">Purchase price <output id="o-price"></output></label><input id="c-price" type="range" min="1000000" max="70000000" step="250000" value="15000000">
+      <label for="c-dep">Deposit <output id="o-dep"></output></label><input id="c-dep" type="range" min="0" max="60" step="1" value="20">
+      <label for="c-rate">Interest rate <output id="o-rate"></output></label><input id="c-rate" type="range" min="7" max="15" step="0.05">
+      <label for="c-term">Term <output id="o-term"></output></label><input id="c-term" type="range" min="5" max="30" step="1" value="20">
+    </form>
+    <div class="res" aria-live="polite"><p>Monthly bond repayment</p><strong id="r-month"></strong>
+      <dl><div><dt>Deposit</dt><dd id="r-dep"></dd></div><div><dt>Transfer duty</dt><dd id="r-duty"></dd></div><div class="t"><dt>Cash needed before attorney fees</dt><dd id="r-cash"></dd></div></dl></div>
+  </div>
+  <p class="note">Transfer duty uses the SARS table in force from 1 April 2026. The starting rate is prime, 10.75% on 19 November 2026. Your bank will quote its own rate, and attorney and bond registration fees are extra. An estimate, not financial advice.</p>
+  <ol class="steps">
+    <li><h3>Offer to purchase</h3><p>You sign a written offer. Once the seller signs, it is a binding sale agreement, so have it checked first.</p></li>
+    <li><h3>Bond approval</h3><p>Most offers depend on finance. Apply to several banks, because their rates can differ.</p></li>
+    <li><h3>Conveyancing</h3><p>The seller normally appoints the transferring attorney. You pay the transfer costs.</p></li>
+    <li><h3>Certificates and duty</h3><p>Rates clearance and compliance certificates are issued, and transfer duty is paid to SARS.</p></li>
+    <li><h3>Registration</h3><p>The Deeds Office registers the home in your name. Allow about two to three months overall.</p></li>
+  </ol>
+</section>
+
+<section id="selling" class="light">
+  <div class="split"><div class="arch"><img loading="lazy" src="img/i50.jpg" alt="A dining room with arched windows onto a garden" data-p=".12"></div>
+  <div><h2 class="sp">Selling a remarkable home takes preparation, not volume</h2>
+    <details open><summary>Valuation</summary><p>A written valuation based on recent registered sales nearby, the condition of the home and the demand we can see. You get the reasoning as well as the number.</p></details>
+    <details><summary>Presentation</summary><p>Architectural photography, accurate floor plans and, where it suits the home, a 3D walkthrough like the ones on this site.</p></details>
+    <details><summary>Private sales</summary><p>If you would rather not advertise, we can introduce the home quietly to buyers who have already told us what they want.</p></details>
+    <details><summary>Letting and management</summary><p>Tenant checks, inspections and rent collection for owners who travel or are keeping a home as an investment.</p></details>
+    <a class="btn" href="#contact" data-why="Selling my home">Ask for a valuation</a></div></div>
+</section>
+
+<section id="faq" class="light">
+  <div class="lead"><h2 class="sp">Questions buyers ask us</h2></div>
+  <div class="qs">
+    <details><summary>Can I buy if I live outside South Africa?</summary><p>Yes. Non-residents can own property here. Banks usually lend non-residents a smaller share of the price, and funds brought in should be recorded so that you can take the proceeds out again later.</p></details>
+    <details><summary>Who pays the agent’s commission?</summary><p>Normally the seller, out of the proceeds of the sale. It is agreed in the mandate before marketing starts.</p></details>
+    <details><summary>What happens if I find a defect?</summary><p>By law the seller completes a disclosure form that is attached to the sale agreement. We still recommend an independent inspection before you make an offer.</p></details>
+    <details><summary>What does an estate levy cover?</summary><p>Usually security, shared gardens, roads and facilities. Ask for the latest financial statements and the conduct rules before you commit.</p></details>
+    <details><summary>Are viewings private?</summary><p>Always. We arrange one party at a time and ask for identification before we share an address.</p></details>
+    <details><summary>Do the homes have backup power and water?</summary><p>Many do. Each listing names what is installed, such as solar, batteries, a generator or a borehole.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="dark">
+  <div class="pic"><img loading="lazy" src="img/h19.jpg" alt="A timber and glass house glowing at night in the rain" data-p=".16"></div>
+  <div class="cf"><div><h2 class="sp">Arrange a private viewing</h2><p>Tell us which home and when suits you. We will confirm the time and the address with you directly.</p><dl id="info"></dl></div>
+  <form id="enq">
+    <label for="e-name">Your name</label><input id="e-name" required autocomplete="name">
+    <label for="e-con">Phone or email</label><input id="e-con" required autocomplete="email">
+    <label for="e-home">I am interested in</label><select id="e-home"></select>
+    <label for="e-date">Preferred day</label><input id="e-date" type="date">
+    <label for="e-msg">Anything we should know</label><textarea id="e-msg" rows="3"></textarea>
+    <p class="pn">We use these details only to answer you and arrange a viewing. <button type="button" class="pv">Read our privacy policy</button></p>
+    <button class="btn">Prepare my request</button>
+    <div id="sent" hidden aria-live="polite"><p>Your request is ready. Choose how to send it.</p><pre></pre><div><a class="btn" id="s-wa" target="_blank" rel="noopener">WhatsApp</a><a class="btn" id="s-em">Email</a><button type="button" class="btn" id="s-cp">Copy</button></div></div>
+  </form></div>
+</section>
+</main>
+
+<footer class="deep">
+  <div class="big" aria-hidden="true"></div>
+  <div class="ft"><p id="off"></p><p><a href="#homes">Homes</a><br><a href="#walkthroughs">3D walkthroughs</a><br><a href="#costs">Buying costs</a><br><a href="#selling">Selling</a><br><button type="button" class="pv">Privacy policy</button></p>
+  <details id="cr"><summary>Photography credits</summary><p></p></details></div>
+  <p class="note">Sample contact details. © 2026 Lee Homes.</p>
+</footer>
+
+<dialog id="privacy" aria-labelledby="p-title"><div>
+  <button type="button" class="btn px">Close</button>
+  <h2 id="p-title">Privacy policy</h2>
+  <p class="draft">Draft. The marked blanks must be filled in, and a South African attorney should check this before the site goes live.</p>
+  <h3>Who we are</h3>
+  <p>Lee Homes (<mark>registered company name and number</mark>) is responsible for the personal information you give us. Our address is <mark>street address</mark>. Our Information Officer is <mark>name</mark>. Contact us on <span data-lee="phone"></span> or at <span data-lee="email"></span>.</p>
+  <h3>What we collect</h3>
+  <p>When you ask for a viewing: your name, your phone number or email, the home you are interested in, your preferred day and anything you add in your message. The form prepares the message on your own device. We receive it only if you send it to us by WhatsApp or email.</p>
+  <p>If you go on to buy, sell or rent through us, we may need more, such as identity documents and proof of address. We will tell you what is needed and why when we ask.</p>
+  <h3>Why we use it</h3>
+  <p>To answer you, arrange viewings, carry out a sale or rental you have asked us to handle, and meet our legal duties, including identity checks under the Financial Intelligence Centre Act. We will send you marketing only if the law allows it or you have agreed, and you can stop it at any time.</p>
+  <h3>Do you have to give it?</h3>
+  <p>No. You can browse the whole site without telling us who you are. Without your name and a way to reach you, we cannot arrange a viewing.</p>
+  <h3>Who we share it with</h3>
+  <p>Only people who need it to help you, such as the seller, the conveyancing attorney or a bond originator, and authorities where the law requires it. We do not sell personal information. WhatsApp and email providers handle messages you send through them, and may store them outside South Africa.</p>
+  <h3>What this website stores</h3>
+  <p>Your shortlist is saved in your own browser and is not sent to us. Clear your browser data to remove it. This site sets no advertising or tracking cookies. Its lettering loads from Google Fonts, so Google receives your internet address when you visit.</p>
+  <h3>How long we keep it</h3>
+  <p>Enquiries that go no further are deleted after <mark>number of months</mark>. Records of a sale or rental are kept for as long as the law requires.</p>
+  <h3>How we protect it</h3>
+  <p>We limit access to the people who need it and take reasonable steps to keep it safe. If your information is accessed unlawfully, we will tell you and the Information Regulator as the law requires.</p>
+  <h3>Your rights</h3>
+  <p>You can ask what we hold about you, ask us to correct or delete it, object to how we use it, or withdraw your consent. Contact us using the details above.</p>
+  <p>You can also complain to the Information Regulator: Woodmead North Office Park, 54 Maxwell Drive, Woodmead, Johannesburg, 2191. Email POPIAComplaints@inforegulator.org.za or call 0800 017 160.</p>
+</div></dialog>
+<dialog id="sheet" aria-labelledby="s-title"></dialog>
+<div id="walk" role="dialog" aria-modal="true" aria-label="3D walkthrough" hidden></div>
+<script src="data.js"></script><script src="logos.js"></script><script src="credits.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
